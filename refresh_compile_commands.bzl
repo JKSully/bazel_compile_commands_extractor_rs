@@ -39,7 +39,7 @@ def refresh_compile_commands(
         labels_to_flags = labels_to_flags,
         exclude_headers = exclude_headers or "",
         exclude_external_sources = exclude_external_sources,
-        **kwargs
+        **kwargs,
     )
 
 def _refresh_compile_commands_wrapper_impl(ctx):
